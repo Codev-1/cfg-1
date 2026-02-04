@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CFG Components | Products</title>
+
+    <link rel="icon" type="image/png" href="img/nlogo.png">
+
+    <link rel="apple-touch-icon" href="img/nlogo.png">
+
+
+  <link rel="stylesheet" href="footer.css">
+
+
+<!-- ⭐ NAVBAR + SIDEBAR CSS ⭐ -->
+  <style>
+    :root{
+      --red:#c70000;
+      --red-deep:#a10000;
+      --yellow:#ffcc00;
+      --bg: #ffffff;
+      --glass: rgba(255,255,255,0.85);
+      --maxw: 1400px;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:"Poppins",system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      color:#111;
+      background:#fafafa;
+    }
+
+   </style>
+</head>
+
+<body>
+
+
+<section id="navbarSection">
+
+<!-- NAVBAR HTML -->
+<nav class="cfg-navbar">
+  <div class="site-container">
+
+    <!-- LOGO -->
+    <div class="logo-box">
+      <img src="img/nlogo.png" alt="CFG Logo">
+      <span>CFG Components</span>
+    </div>
+
+    <!-- DESKTOP MENU -->
+    <div class="cfg-menu">
+      <a href="index.html" >Home</a>
+      <a href="about.html">About</a>
+       <!-- PRODUCTS DROPDOWN -->
+  <div class="cfg-dropdown">
+    <a href="products.html" class="cfg-drop-btn, active">Products ▾</a>
+
+    <div class="cfg-dropdown-menu">
+     <a href="pdoor.html">Elevator Door</a>
+      <a href="ptack.html">Traction Machine</a>
+      <a href="phydra.html">Hydraulic Kits</a>
+      <a href="psensor.html">Door Sensor</a>
+      <a href="pguide.html">Elevator Guide Rails</a>
+      <a href="pcarcab.html">Cabins & Car Frames</a>
+      <a href="parking.html">Parking Solutions</a>
+      <a href="pelecomponents.html">Elevator Components</a>
+
+      
+    </div>
+  </div>
+      <a href="gallary.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- MOBILE ICON -->
+<div class="cfg-menu-icon" id="openMenu">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+  </div>
+</nav>
+
+
+<!-- SIDEBAR DRAWER -->
+<div class="cfg-sidebar" id="sidebar">
+<div class="cfg-sidebar-header">
+  <div class="cfg-sidebar-logo">
+    <img src="img/nlogo.png" alt="CFG Logo">
+    <span>CFG Components</span>
+  </div>
+
+  <!-- <div class="cfg-close-btn" id="closeMenu">&times;</div> -->
+</div>
+
+  <a href="index.html" >Home</a>
+  <a href="about.html">About</a>
+    <!-- MOBILE PRODUCTS -->
+<div class="cfg-mobile-products">
+  <div class="cfg-mobile-title" id="mobileProducts">
+    Products <span>+</span>
+  </div>
+
+  <div class="cfg-mobile-submenu">
+   <a href="pdoor.html">Elevator Door</a>
+      <a href="ptack.html">Traction Machine</a>
+      <a href="phydra.html">Hydraulic Kits</a>
+      <a href="psensor.html">Door Sensor</a>
+      <a href="pguide.html">Elevator Guide Rails</a>
+      <a href="pcarcab.html">Cabins & Car Frames</a>
+      <a href="parking.html">Parking Solutions</a>
+      <a href="pelecomponents.html">Elevator Components</a>
+    <a href="products.html" class="view-all, active">View All</a>
+  </div>
+</div>
+  <a href="gallary.html">Gallery</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+</section>
+
+<style>
+:root{
+  --red:#D70000;
+  --yellow:#F4C400;
+  --dark:#1a1a1a;
+}
+
+/* ----------------------------------------------
+   PREMIUM NAVBAR WITH BRUSHED METAL TEXTURE
+----------------------------------------------- */
+.cfg-navbar{
+  width:100%;
+
+    background:#ffffff url('https://www.transparenttextures.com/patterns/white-wall.png');
+     
+
+  background-size:cover;
+
+  position:fixed;
+  top:0;
+  left:0;
+  z-index:999999;
+
+  backdrop-filter:blur(6px);
+  -webkit-backdrop-filter:blur(6px);
+
+  box-shadow:
+      0 4px 12px rgba(0,0,0,0.18),
+      inset 0 -2px 4px rgba(255,255,255,0.5);
+
+  transition:0.3s ease;
+}
+
+/* container */
+.cfg-navbar .site-container{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  height:85px;
+  padding:0 18px;
+}
+
+/* ----------------------------------------------
+   LOGO
+----------------------------------------------- */
+.logo-box{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.logo-box img{
+  height:55px;
+}
+.logo-box span{
+  font-size:24px;
+  font-weight:700;
+  color:var(--red);
+  letter-spacing:0.4px;
+}
+
+/* ----------------------------------------------
+   MENU (Desktop)
+----------------------------------------------- */
+.cfg-menu{
+  display:flex;
+  align-items: center;
+  gap:42px;
+}
+
+.cfg-menu a{
+  font-size:17px;
+  font-weight:500;
+  text-decoration:none;
+  color:#111;
+  padding:8px 4px;
+  position:relative;
+  transition:0.3s ease;
+}
+
+/* Hover glow */
+.cfg-menu a:hover{
+  color:var(--red);
+  text-shadow:0 0 10px rgba(215,0,0,0.45);
+}
+
+/* underline animation */
+.cfg-menu a::after{
+  content:"";
+  position:absolute;
+  width:0;
+  height:3px;
+  bottom:0;
+  left:0;
+  background:var(--red);
+  border-radius:20px;
+  transition:0.3s ease;
+}
+.cfg-menu a:hover::after{
+  width:100%;
+}
+
+/* ACTIVE button style */
+.cfg-menu a.active{
+  background:var(--red);
+  color:#fff !important;
+  padding:8px 18px;
+  border-radius:20px;
+  font-weight:600;
+  box-shadow:0 4px 12px rgba(215,0,0,0.4);
+}
+.cfg-menu a.active::after{ width:0 !important; }
+
+/* ----------------------------------------------
+   MOBILE MENU ICON
+----------------------------------------------- */
+/* .cfg-menu-icon{
+  display:none;
+  font-size:36px;
+  cursor:pointer;
+  color:var(--red);
+  transition:0.3s ease;
+} */ 
+ /* .cfg-menu-icon:hover{
+  transform:scale(1.15);
+} */
+
+/* ----------------------------------------------
+   SIDEBAR / MOBILE DRAWER
+----------------------------------------------- */
+.cfg-sidebar{
+  position:fixed;
+  top:0;
+  left:0;
+  height:100%;
+  width:300px;
+
+    background:#ffffff url('https://www.transparenttextures.com/patterns/white-wall.png');
+
+
+  background-size:600px;
+
+  transform:translateX(-100%);
+  transition:0.4s ease;
+
+  padding:50px 30px 30px;
+  border-top-right-radius:22px;
+  border-bottom-right-radius:22px;
+
+  box-shadow:6px 0 25px rgba(0,0,0,0.25);
+  z-index:999999;
+}
+
+/* active drawer */
+.cfg-sidebar.active{
+  transform:translateX(0);
+}
+
+/* close button */
+.cfg-close-btn{
+  font-size:38px;
+  color:var(--red);
+  cursor:pointer;
+  margin-bottom:28px;
+  transition:0.3s;
+}
+.cfg-close-btn:hover{
+  transform:scale(1.2);
+}
+
+/* mobile links */
+.cfg-sidebar a{
+  font-size:20px;
+  padding:16px 0;
+  border-bottom:1px solid #ddd;
+  display:block;
+  text-decoration:none;
+  color:#222;
+  transition:0.3s;
+}
+.cfg-sidebar a:hover{
+  color:var(--red);
+  padding-left:10px;
+}
+
+/* ACTIVE in mobile */
+.cfg-sidebar a.active{
+  color:var(--red);
+  font-weight:700;
+  padding-left:12px;
+}
+
+
+/* ----------------------------------------------
+   DROPDOWN (DESKTOP)
+----------------------------------------------- */
+.cfg-dropdown{
+  position:relative;
+}
+
+.cfg-drop-btn{
+  cursor:pointer;
+  
+}
+
+.cfg-dropdown-menu{
+  position:absolute;
+  top:150%;
+  left:1px;
+  min-width:220px;
+  background:#fff;
+  border-radius:1px;
+  padding:12px 0;
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(10px);
+  transition:0.35s ease;
+  box-shadow:0 25px 45px rgba(0,0,0,0.18);
+  z-index:9999;
+}
+
+.cfg-dropdown:hover .cfg-dropdown-menu{
+  opacity:1;
+  visibility:visible;
+  transform:translateY(0);
+}
+
+.cfg-dropdown-menu a{
+  display:block;
+  padding:12px 22px;
+  font-size:15px;
+  color:#222;
+  text-decoration:none;
+  transition:0.3s ease;
+}
+
+.cfg-dropdown-menu a:hover{
+  background:rgba(215,0,0,0.01);
+  color:var(--red);
+  padding-left:28px;
+}
+
+.cfg-dropdown-menu .view-all{
+  font-weight:600;
+  color:var(--red);
+}
+
+/* ----------------------------------------------
+   MOBILE PRODUCTS DROPDOWN
+----------------------------------------------- */
+.cfg-mobile-products{
+  border-bottom:1px solid #ddd;
+}
+
+.cfg-mobile-title{
+  font-size:20px;
+  padding:16px 0;
+  cursor:pointer;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.cfg-mobile-title span{
+  font-size:22px;
+  transition:0.3s ease;
+}
+
+.cfg-mobile-submenu{
+  max-height:0;
+  overflow:hidden;
+  transition:max-height 0.35s ease;
+}
+
+.cfg-mobile-submenu a{
+  padding:12px 0 12px 14px;
+  font-size:17px;
+  display:block;
+  text-decoration:none;
+  color:#444;
+}
+
+.cfg-mobile-submenu a:hover{
+  color:var(--red);
+}
+
+.cfg-mobile-products.active .cfg-mobile-submenu{
+  max-height:300px;
+}
+
+.cfg-mobile-products.active .cfg-mobile-title span{
+  transform:rotate(45deg);
+}
+
+
+/* ----------------------------------------------
+   SIDEBAR HEADER (LOGO + CLOSE)
+----------------------------------------------- */
+.cfg-sidebar-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:30px;
+}
+
+/* logo inside sidebar */
+.cfg-sidebar-logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-left: -15px;
+}
+
+.cfg-sidebar-logo img{
+  height:59px;
+}
+
+.cfg-sidebar-logo span{
+  font-size:20px;
+  font-weight:700;
+  color:var(--red);
+  letter-spacing:0.4px;
+}
+
+/* close button refinement */
+.cfg-close-btn{
+  font-size:36px;
+  color:var(--red);
+  cursor:pointer;
+  line-height:1;
+  transition:0.3s ease;
+}
+
+.cfg-close-btn:hover{
+  transform:rotate(180deg) scale(1.1);
+}
+
+/* MOBILE MENU ICON (Animated) */
+.cfg-menu-icon{
+  display:none;
+  width:28px;
+   padding: 6px 0;
+  cursor:pointer;
+  /* display:flex; */
+  flex-direction:column;
+  justify-content:space-between;
+}
+
+.cfg-menu-icon span{
+  display: block;
+  height:3px;
+  width:100%;
+  background:var(--red);
+  border-radius: 999px;
+    margin-bottom: 8px;   /* ✅ REAL spacing (mobile-safe) */
+    transition:
+        transform 0.45s cubic-bezier(.68,-0.55,.27,1.55),
+        opacity 0.3s ease;
+}
+
+.cfg-menu span:last-child{
+margin-bottom: 0;
+}
+
+/* ACTIVE → CLOSE ICON */
+.cfg-menu-icon.active span:nth-child(1){
+    transform: translateY(11px) rotate(135deg);
+}
+
+.cfg-menu-icon.active span:nth-child(2){
+   opacity: 0;
+    transform: scale(0);
+}
+
+.cfg-menu-icon.active span:nth-child(3){
+   transform: translateY(-11px) rotate(-135deg);
+}
+
+
+
+
+
+/* ----------------------------------------------
+   RESPONSIVE
+----------------------------------------------- */
+@media(max-width:900px){
+  .cfg-menu{display:none;}
+
+  .cfg-menu-icon{
+    display:flex;        
+    align-items:center;
+    justify-content:center;
+  }
+}
+
+</style>
+
+<script>
+const sidebar = document.getElementById("sidebar");
+const openMenu = document.getElementById("openMenu");
+const closeMenu = document.getElementById("closeMenu");
+
+/* OPEN / CLOSE via HAMBURGER */
+openMenu.addEventListener("click", (e) => {
+  e.stopPropagation();               // 🔴 stop bubbling
+  sidebar.classList.toggle("active");
+  openMenu.classList.toggle("active");
+});
+
+/* CLOSE via X */
+closeMenu.addEventListener("click", (e) => {
+  e.stopPropagation();
+  sidebar.classList.remove("active");
+  openMenu.classList.remove("active");
+});
+
+/* PREVENT CLOSE WHEN CLICKING INSIDE SIDEBAR */
+sidebar.addEventListener("click", (e) => {
+  e.stopPropagation();
+});
+
+/* CLOSE WHEN CLICKING ANYWHERE ELSE */
+document.addEventListener("click", () => {
+  if (sidebar.classList.contains("active")) {
+    sidebar.classList.remove("active");
+    openMenu.classList.remove("active");
+  }
+});
+</script>
+
+
+
+<script>
+const mobileProducts = document.getElementById("mobileProducts");
+const submenu = mobileProducts.nextElementSibling;
+
+mobileProducts.addEventListener("click", () => {
+  const parent = mobileProducts.parentElement;
+
+  parent.classList.toggle("active");
+
+  if (parent.classList.contains("active")) {
+    submenu.style.maxHeight = submenu.scrollHeight + "px";
+  } else {
+    submenu.style.maxHeight = null;
+  }
+});
+</script>
+
+
+<!-- ===============================
+     PRODUCTS HERO – CFG COMPONENTS
+================================ -->
+<section id="cfg-products-hero" style="
+  width:100%;
+  min-height:70vh;
+  display:flex;
+  align-items:center;
+  position:relative;
+  overflow:hidden;
+  font-family:'Poppins',sans-serif;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0,0,0,0.55),
+      rgba(0,0,0,0.65)
+    ),
+    url('https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=80&w=1800&auto=format&fit=crop')
+    center / cover no-repeat;
+">
+
+  <!-- Soft industrial overlay -->
+  <div style="
+    position:absolute;
+    inset:0;
+    background:
+      linear-gradient(
+        to right,
+        rgba(0,0,0,0.55),
+        rgba(0,0,0,0.25)
+      );
+    z-index:0;
+  "></div>
+
+  <!-- CONTENT -->
+  <div style="
+    max-width:1600px;
+    margin:auto;
+    padding:0 40px;
+    position:relative;
+    z-index:2;
+    color:#ffffff;
+  ">
+
+     <span style="
+      display:inline-block;
+      padding:8px 22px;
+      
+      border-radius:999px;
+      font-size:14px;
+      font-weight:600;
+      letter-spacing:1px;
+      margin-bottom:22px;
+    ">
+     
+    </span> 
+
+    <h1 style="
+      font-size:64px;
+      font-weight:800;
+      line-height:1.05;
+      max-width:900px;
+      margin:0 0 24px;
+    ">
+      Precision Engineered<br>
+      <span style="color:#ffb3b3;">Elevator Products</span>
+    </h1>
+
+    <p style="
+      font-size:22px;
+      line-height:1.7;
+      max-width:680px;
+      color:#e6e6e6;
+    ">
+      From elevator doors and traction machines to hydraulic kits, guide rails,
+      cabins and safety components — CFG Components delivers reliable solutions
+      built for performance and longevity.
+    </p>
+
+  </div>
+
+</section>
+
+
+
+
+
+<section id="cfg-products">
+
+  <div class="cfg-products-container">
+
+    <!-- HEADER -->
+    <div class="cfg-products-header">
+      <h1>Our Product Range</h1>
+      <p>
+        Comprehensive elevator components and systems engineered for safety,
+        durability and performance.
+      </p>
+    </div>
+
+    <!-- GRID -->
+    <div class="cfg-products-grid">
+
+      <!-- Doors -->
+      <a href="pdoor.html" class="cfg-product-card">
+        <img src="door/ss1.jpg" alt="Elevator Doors">
+        <h3>Elevator Doors</h3>
+        <span>Automatic & Manual Doors</span>
+      </a>
+
+      <!-- Traction Machine -->
+      <a href="ptack.html" class="cfg-product-card">
+        <img src="img/tractio.png" alt="Traction Machine">
+        <h3>Traction Machines</h3>
+        <span>Geared & Gearless</span>
+      </a>
+
+      <!-- Hydraulic Kits -->
+      <a href="phydra.html" class="cfg-product-card">
+        <img src="img/hycy.jpeg" alt="Hydraulic Kits">
+        <h3>Hydraulic Kits</h3>
+        <span>Cylinders & Powerpacks</span>
+      </a>
+
+      <!-- Door Sensor -->
+      <a href="psensor.html" class="cfg-product-card">
+        <img src="img/dsen.jpeg" alt="Door Sensor">
+        <h3>Door Sensors</h3>
+        <span>Safety & Detection Systems</span>
+      </a>
+
+      <!-- Guide Rails -->
+      <a href="pguide.html" class="cfg-product-card">
+        <img src="img/elevator-guide-rail-removebg-preview.png" alt="Guide Rails">
+        <h3>Elevator Guide Rails</h3>
+        <span>Precision Rail Systems</span>
+      </a>
+
+      <!-- Cabins -->
+      <a href="pcarcab.html" class="cfg-product-card">
+        <img src="img/sss cabin.jpg" alt="Cabins & Frames">
+        <h3>Cabins & Car Frames</h3>
+        <span>Custom & Standard Designs</span>
+      </a>
+
+        <!-- parking -->
+      <a href="parking.html" class="cfg-product-card">
+        <img src="door/parking.webp" alt="Cabins & Frames">
+        <h3>Parking Solutions</h3>
+        <span>2-Level & 3-Level Parking System</span>
+      </a>
+
+
+      <!-- Components -->
+      <a href="pelecomponents.html" class="cfg-product-card">
+        <img src="img/home_about_02-removebg-preview.png" alt="Elevator Components">
+        <h3>Elevator Components</h3>
+        <span>Governors, Clips, Switches & More</span>
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+<style>
+#cfg-products{
+  padding:110px 24px;
+  background:#ffffff;
+  font-family:'Poppins',sans-serif;
+}
+
+.cfg-products-container{
+  max-width:1600px;
+  margin:auto;
+}
+
+/* Header */
+.cfg-products-header{
+  text-align:center;
+  max-width:760px;
+  margin:0 auto 70px;
+}
+
+.cfg-products-header h1{
+  font-size:54px;
+  font-weight:800;
+  color:#1f1f1f;
+  margin-bottom:14px;
+}
+
+.cfg-products-header p{
+  font-size:25px;
+  color:#555;
+  line-height:1.7;
+}
+
+/* Grid */
+.cfg-products-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(400px,1fr));
+  gap:34px;
+}
+
+/* Card */
+.cfg-product-card{
+  background:#f4ebde;
+  border-radius:0px;
+  overflow:hidden;
+  text-decoration:none;
+  box-shadow:0 22px 50px rgba(0,0,0,0.08);
+  transform:translateY(50px);
+  opacity:0;
+  transition:all .45s ease;
+}
+
+.cfg-product-card img{
+  width:100%;
+  height:400px;
+  object-fit:cover;
+  transition:transform .6s ease;
+}
+
+.cfg-product-card h3{
+  font-size:25px;
+  font-weight:700;
+  color:#1f1f1f;
+  margin:22px 22px 6px;
+}
+
+.cfg-product-card span{
+  font-size:17px;
+  color:#666;
+  margin:0 22px 24px;
+  display:block;
+}
+
+/* Hover */
+.cfg-product-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 35px 70px rgba(0,0,0,0.14);
+}
+
+.cfg-product-card:hover img{
+  transform:scale(1.08);
+}
+</style>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js"></script>
+
+<script>
+gsap.registerPlugin(ScrollTrigger);
+
+gsap.to(".cfg-product-card",{
+  opacity:1,
+  y:0,
+  duration:1,
+  ease:"power3.out",
+  stagger:0.18,
+  scrollTrigger:{
+    trigger:"#cfg-products",
+    start:"top 75%"
+  }
+});
+</script>
+
+
+<section class="product-cta">
+  <div class="cta-inner">
+    <h2 class="gsap-cta">Looking for Reliable Elevator Components?</h2>
+    <p class="gsap-cta">Our experts will guide you to the perfect solution.</p>
+    
+    <button class="cta-btn gsap-cta" onclick="sendQuoteRequest('Full Elevator Components Range')">
+      Request a Quote Now
+    </button>
+  </div>
+</section>
+
+<style>
+.product-cta {
+  padding: 100px 24px;
+  background: linear-gradient(135deg, #050a12 0%, #1a1f26 100%);
+  text-align: center;
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle background pattern */
+.product-cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(199, 0, 0, 0.15) 1px, transparent 1px);
+  background-size: 30px 30px;
+  opacity: 0.3;
+}
+
+.cta-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  margin: auto;
+}
+
+.product-cta h2 {
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 15px;
+  letter-spacing: -1px;
+}
+
+.product-cta p {
+  font-size: 19px;
+  color: #ccc;
+  margin-bottom: 40px;
+  font-weight: 400;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 18px 50px;
+  background: #c70000;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  box-shadow: 0 15px 35px rgba(199, 0, 0, 0.4);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.cta-btn:hover {
+  transform: translateY(-5px) scale(1.05);
+  background: #e60000;
+  box-shadow: 0 20px 45px rgba(199, 0, 0, 0.6);
+}
+
+/* Tablet & Mobile Compatibility */
+@media (max-width: 768px) {
+  .product-cta { padding: 70px 20px; }
+  .product-cta h2 { font-size: 30px; }
+  .product-cta p { font-size: 16px; }
+  .cta-btn { padding: 15px 35px; width: 100%; max-width: 300px; }
+}
+</style>
+
+<script>
+function sendQuoteRequest(productName) {
+    const whatsappNumber = "918380904311";
+    const emailAddress = "cfg.components@gmail.com";
+    
+    const messageBody = `Hello CFG Components, I am interested in a quote for: ${productName}. Please contact me with pricing and technical details.`;
+    
+    // 1. Trigger WhatsApp
+    const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(messageBody)}`;
+    window.open(whatsappURL, '_blank');
+
+    // 2. Trigger Email Confirmation after a brief delay
+    setTimeout(() => {
+        if(confirm("Opening WhatsApp for your inquiry. Would you also like to send a backup Email for our formal records?")) {
+            const mailtoURL = `mailto:${emailAddress}?subject=Inquiry: ${productName}&body=${messageBody}`;
+            window.location.href = mailtoURL;
+        }
+    }, 1000);
+}
+</script>
+
+
+
+<!-- CFG PREMIUM MARQUEE -->
+<!-- CFG GSAP MARQUEE WITH GEAR -->
+<section style="
+  width:100%;
+  background:#111;
+  overflow:hidden;
+  font-family:'Poppins',sans-serif;
+">
+
+  <div style="width:100%; overflow:hidden;">
+
+    <div id="cfgMarqueeTrack" style="
+      display:flex;
+      width:max-content;
+      align-items:center;
+      padding:18px 0;
+      white-space:nowrap;
+    ">
+
+      <!-- CONTENT (DUPLICATED FOR LOOP) -->
+      <div class="cfg-marquee-content">
+        <span class="cfg-brand">CFG COMPONENTS</span>
+        <span class="cfg-text">Precision Elevator Components</span>
+
+        <span class="cfg-gear">⚙</span>
+
+        <span class="cfg-text">Trusted Since 2017</span>
+
+        <span class="cfg-gear">⚙</span>
+
+        <span class="cfg-text">Doors • Traction Machines • Hydraulics</span>
+
+        <span class="cfg-gear">⚙</span>
+
+        <span class="cfg-text">Quality • Reliability • Performance</span>
+      </div>
+
+      <div class="cfg-marquee-content">
+        <span class="cfg-brand">CFG COMPONENTS</span>
+        <span class="cfg-text">Precision Elevator Components</span>
+
+        <span class="cfg-gear">⚙</span>
+
+        <span class="cfg-text">Trusted Since 2017</span>
+
+        <span class="cfg-gear">⚙</span>
+
+        <span class="cfg-text">Doors • Traction Machines • Hydraulics</span>
+
+        <span class="cfg-gear">⚙</span>
+
+        <span class="cfg-text">Quality • Reliability • Performance</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+
+<style>
+.cfg-marquee-content{
+  display:flex;
+  align-items:center;
+}
+
+/* TEXT */
+.cfg-brand{
+  color:#c70000;
+  font-weight:800;
+  font-size:24px;
+  margin:0 40px;
+}
+
+.cfg-text{
+  color:#fff;
+  font-size:20px;
+  margin-right:40px;
+}
+
+/* GEAR */
+.cfg-gear{
+  color:#c70000;
+  font-size:26px;
+  margin-right:40px;
+  display:inline-flex;
+}
+
+/* MOBILE SCALE */
+@media (max-width:768px){
+  .cfg-brand{ font-size:18px; margin:0 24px; }
+  .cfg-text{ font-size:15px; margin-right:24px; }
+  .cfg-gear{ font-size:20px; margin-right:24px; }
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+  const track = document.getElementById("cfgMarqueeTrack");
+
+  // MARQUEE MOVE
+  const marqueeTween = gsap.to(track, {
+    xPercent: -50,
+    duration: 22,
+    ease: "none",
+    repeat: -1
+  });
+
+  // ROTATING GEARS
+  gsap.to(".cfg-gear", {
+    rotation: 360,
+    duration: 3,
+    ease: "linear",
+    repeat: -1,
+    transformOrigin: "50% 50%"
+  });
+
+  // PAUSE ON HOVER
+  track.addEventListener("mouseenter", () => marqueeTween.pause());
+  track.addEventListener("mouseleave", () => marqueeTween.resume());
+
+});
+</script>
+
+
+
+
+
+
+<div id="footer-placeholder"></div>
+
+<script>
+fetch("footer.html")
+  .then(res => res.text())
+  .then(data => {
+    document.getElementById("footer-placeholder").innerHTML = data;
+  });
+</script>
+
+
+
+
+</body>
+</html>

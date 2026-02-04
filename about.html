@@ -1,0 +1,1672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CFG Components | About</title>
+
+    <link rel="icon" type="image/png" href="img/nlogo.png">
+
+    <link rel="apple-touch-icon" href="img/nlogo.png">
+
+ <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" />
+
+
+  <link rel="stylesheet" href="footer.css">
+
+   <!-- ⭐ NAVBAR + SIDEBAR CSS ⭐ -->
+
+  <!-- <style>
+  /* Base Responsive Settings */
+  :root { --brand-red: #c70000; }
+
+  /* Hero Section Responsiveness */
+  @media (max-width: 768px) {
+    #about-hero { height: auto !important; padding: 100px 0 !important; }
+    #about-hero h1 { font-size: 32px !important; }
+  }
+
+  /* About Overview Grid Fix */
+  @media (max-width: 992px) {
+    #about-overview .cfg-container-grid { 
+        grid-template-columns: 1fr !important; 
+        gap: 40px !important; 
+    }
+    #about-overview h2 { font-size: 32px !important; }
+    .about-img img { height: 300px !important; }
+  }
+
+  /* Values/Vision/Mission Split Slider Fix */
+  @media (max-width: 768px) {
+    .slider-container { height: auto !important; overflow: visible !important; width: 100% !important; }
+    .left-slide { width: 100% !important; position: relative !important; }
+    .right-slide { display: none !important; } /* Hide images on mobile for speed */
+    .left-slide > div { padding: 40px 24px !important; height: auto !important; }
+    .left-slide h1 { font-size: 32px !important; }
+    .action-buttons { display: none !important; } /* Not needed for stacked layout */
+  }
+
+  /* Why Choose CFG Horizontal Slider Fix */
+  @media (max-width: 768px) {
+    .cfg-card { width: 100% !important; height: 350px !important; flex-shrink: unset !important; }
+    #cfgTrack { flex-direction: column !important; padding: 0 20px !important; }
+    .cfg-card.active { width: 100% !important; }
+    .cfg-content { opacity: 1 !important; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent) !important; }
+  }
+
+  /* Precision Slider (Horizontal with Text) Fix */
+  @media (max-width: 992px) {
+    #cfg-slider { height: auto !important; }
+    .cfg-slide { flex-direction: column !important; }
+    .cfg-slide img { width: 100% !important; height: 300px !important; }
+    .cfg-slide div { width: 100% !important; padding: 30px 20px !important; }
+    #cfg-slider .controls-container { right: 20px !important; bottom: 20px !important; }
+  }
+</style> -->
+
+  <style>
+    :root{
+      --red:#c70000;
+      --red-deep:#a10000;
+      --yellow:#ffcc00;
+      --bg: #ffffff;
+      --glass: rgba(255,255,255,0.85);
+      --maxw: 1400px;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:"Poppins",system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      color:#111;
+      background:#fafafa;
+      padding-top: 85px;
+    }
+      
+   </style>
+
+
+</head>
+<body>
+
+<section id="navbarSection">
+
+<!-- NAVBAR HTML -->
+<nav class="cfg-navbar">
+  <div class="site-container">
+
+    <!-- LOGO -->
+    <div class="logo-box">
+      <img src="img/nlogo.png" alt="CFG Logo">
+      <span>CFG Components</span>
+    </div>
+
+    <!-- DESKTOP MENU -->
+    <div class="cfg-menu">
+      <a href="index.html" >Home</a>
+      <a href="about.html"class="active">About</a>
+       <!-- PRODUCTS DROPDOWN -->
+  <div class="cfg-dropdown">
+    <a href="products.html" class="cfg-drop-btn">Products ▾</a>
+
+    <div class="cfg-dropdown-menu">
+     <a href="pdoor.html">Elevator Door</a>
+      <a href="ptack.html">Traction Machine</a>
+      <a href="phydra.html">Hydraulic Kits</a>
+      <a href="psensor.html">Door Sensor</a>
+      <a href="pguide.html">Elevator Guide Rails</a>
+      <a href="pcarcab.html">Cabins & Car Frames</a>
+      <a href="parking.html">Parking Solutions</a>
+      <a href="pelecomponents.html">Elevator Components</a>
+      
+    </div>
+  </div>
+      <a href="gallary.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- MOBILE ICON -->
+<div class="cfg-menu-icon" id="openMenu">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+  </div>
+</nav>
+
+
+<!-- SIDEBAR DRAWER -->
+<div class="cfg-sidebar" id="sidebar">
+<div class="cfg-sidebar-header">
+  <div class="cfg-sidebar-logo">
+    <img src="img/nlogo.png" alt="CFG Logo">
+    <span>CFG Components</span>
+  </div>
+
+  <!-- <div class="cfg-close-btn" id="closeMenu">&times;</div> -->
+</div>
+
+  <a href="index.html" >Home</a>
+  <a href="about.html" class="active">About</a>
+    <!-- MOBILE PRODUCTS -->
+<div class="cfg-mobile-products">
+  <div class="cfg-mobile-title" id="mobileProducts">
+    Products <span>+</span>
+  </div>
+
+  <div class="cfg-mobile-submenu">
+   <a href="pdoor.html">Elevator Door</a>
+      <a href="ptack.html">Traction Machine</a>
+      <a href="phydra.html">Hydraulic Kits</a>
+      <a href="psensor.html">Door Sensor</a>
+      <a href="pguide.html">Elevator Guide Rails</a>
+      <a href="pcarcab.html">Cabins & Car Frames</a>
+      <a href="parking.html">Parking Solutions</a>
+      <a href="pelecomponents.html">Elevator Components</a>
+    <a href="products.html" class="view-all">View All</a>
+  </div>
+</div>
+  <a href="gallary.html">Gallery</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+</section>
+
+<style>
+:root{
+  --red:#D70000;
+  --yellow:#F4C400;
+  --dark:#1a1a1a;
+}
+
+body{
+  margin:0;
+  padding-top: 85px;
+  padding-top:var(--nav-height);
+  overflow-x:hidden;
+}
+
+/* ----------------------------------------------
+   PREMIUM NAVBAR WITH BRUSHED METAL TEXTURE
+----------------------------------------------- */
+.cfg-navbar{
+  width:100%;
+
+    background:#ffffff url('https://www.transparenttextures.com/patterns/white-wall.png');
+     
+
+  background-size:cover;
+
+  position:fixed;
+  top:0;
+  left:0;
+  z-index:999999;
+
+  backdrop-filter:blur(6px);
+  -webkit-backdrop-filter:blur(6px);
+
+  box-shadow:
+      0 4px 12px rgba(0,0,0,0.18),
+      inset 0 -2px 4px rgba(255,255,255,0.5);
+
+  transition:0.3s ease;
+}
+
+/* container */
+.cfg-navbar .site-container{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  height:85px;
+  padding:0 18px;
+}
+
+/* ----------------------------------------------
+   LOGO
+----------------------------------------------- */
+.logo-box{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.logo-box img{
+  height:55px;
+}
+.logo-box span{
+  font-size:24px;
+  font-weight:700;
+  color:var(--red);
+  letter-spacing:0.4px;
+}
+
+/* ----------------------------------------------
+   MENU (Desktop)
+----------------------------------------------- */
+.cfg-menu{
+  display:flex;
+  align-items: center;
+  gap:42px;
+}
+
+.cfg-menu a{
+  font-size:17px;
+  font-weight:500;
+  text-decoration:none;
+  color:#111;
+  padding:8px 4px;
+  position:relative;
+  transition:0.3s ease;
+}
+
+/* Hover glow */
+.cfg-menu a:hover{
+  color:var(--red);
+  text-shadow:0 0 10px rgba(215,0,0,0.45);
+}
+
+/* underline animation */
+.cfg-menu a::after{
+  content:"";
+  position:absolute;
+  width:0;
+  height:3px;
+  bottom:0;
+  left:0;
+  background:var(--red);
+  border-radius:20px;
+  transition:0.3s ease;
+}
+.cfg-menu a:hover::after{
+  width:100%;
+}
+
+/* ACTIVE button style */
+.cfg-menu a.active{
+  background:var(--red);
+  color:#fff !important;
+  padding:8px 18px;
+  border-radius:20px;
+  font-weight:600;
+  box-shadow:0 4px 12px rgba(215,0,0,0.4);
+}
+.cfg-menu a.active::after{ width:0 !important; }
+
+/* ----------------------------------------------
+   MOBILE MENU ICON
+----------------------------------------------- */
+/* .cfg-menu-icon{
+  display:none;
+  font-size:36px;
+  cursor:pointer;
+  color:var(--red);
+  transition:0.3s ease;
+} */ 
+ /* .cfg-menu-icon:hover{
+  transform:scale(1.15);
+} */
+
+/* ----------------------------------------------
+   SIDEBAR / MOBILE DRAWER
+----------------------------------------------- */
+.cfg-sidebar{
+  position:fixed;
+  top:0;
+  left:0;
+  height:100%;
+  width:300px;
+
+    background:#ffffff url('https://www.transparenttextures.com/patterns/white-wall.png');
+
+
+  background-size:600px;
+
+  transform:translateX(-100%);
+  transition:0.4s ease;
+
+  padding:50px 30px 30px;
+  border-top-right-radius:22px;
+  border-bottom-right-radius:22px;
+
+  box-shadow:6px 0 25px rgba(0,0,0,0.25);
+  z-index:999999;
+}
+
+/* active drawer */
+.cfg-sidebar.active{
+  transform:translateX(0);
+}
+
+/* close button */
+.cfg-close-btn{
+  font-size:38px;
+  color:var(--red);
+  cursor:pointer;
+  margin-bottom:28px;
+  transition:0.3s;
+}
+.cfg-close-btn:hover{
+  transform:scale(1.2);
+}
+
+/* mobile links */
+.cfg-sidebar a{
+  font-size:20px;
+  padding:16px 0;
+  border-bottom:1px solid #ddd;
+  display:block;
+  text-decoration:none;
+  color:#222;
+  transition:0.3s;
+}
+.cfg-sidebar a:hover{
+  color:var(--red);
+  padding-left:10px;
+}
+
+/* ACTIVE in mobile */
+.cfg-sidebar a.active{
+  color:var(--red);
+  font-weight:700;
+  padding-left:12px;
+}
+
+
+/* ----------------------------------------------
+   DROPDOWN (DESKTOP)
+----------------------------------------------- */
+.cfg-dropdown{
+  position:relative;
+}
+
+.cfg-drop-btn{
+  cursor:pointer;
+  
+}
+
+.cfg-dropdown-menu{
+  position:absolute;
+  top:150%;
+  left:1px;
+  min-width:220px;
+  background:#fff;
+  border-radius:1px;
+  padding:12px 0;
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(10px);
+  transition:0.35s ease;
+  box-shadow:0 25px 45px rgba(0,0,0,0.18);
+  z-index:9999;
+}
+
+.cfg-dropdown:hover .cfg-dropdown-menu{
+  opacity:1;
+  visibility:visible;
+  transform:translateY(0);
+}
+
+.cfg-dropdown-menu a{
+  display:block;
+  padding:12px 22px;
+  font-size:15px;
+  color:#222;
+  text-decoration:none;
+  transition:0.3s ease;
+}
+
+.cfg-dropdown-menu a:hover{
+  background:rgba(215,0,0,0.01);
+  color:var(--red);
+  padding-left:28px;
+}
+
+.cfg-dropdown-menu .view-all{
+  font-weight:600;
+  color:var(--red);
+}
+
+/* ----------------------------------------------
+   MOBILE PRODUCTS DROPDOWN
+----------------------------------------------- */
+.cfg-mobile-products{
+  border-bottom:1px solid #ddd;
+}
+
+.cfg-mobile-title{
+  font-size:20px;
+  padding:16px 0;
+  cursor:pointer;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.cfg-mobile-title span{
+  font-size:22px;
+  transition:0.3s ease;
+}
+
+.cfg-mobile-submenu{
+  max-height:0;
+  overflow:hidden;
+  transition:max-height 0.35s ease;
+}
+
+.cfg-mobile-submenu a{
+  padding:12px 0 12px 14px;
+  font-size:17px;
+  display:block;
+  text-decoration:none;
+  color:#444;
+}
+
+.cfg-mobile-submenu a:hover{
+  color:var(--red);
+}
+
+.cfg-mobile-products.active .cfg-mobile-submenu{
+  max-height:300px;
+}
+
+.cfg-mobile-products.active .cfg-mobile-title span{
+  transform:rotate(45deg);
+}
+
+
+/* ----------------------------------------------
+   SIDEBAR HEADER (LOGO + CLOSE)
+----------------------------------------------- */
+.cfg-sidebar-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:30px;
+}
+
+/* logo inside sidebar */
+.cfg-sidebar-logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-left: -15px;
+}
+
+.cfg-sidebar-logo img{
+  height:59px;
+}
+
+.cfg-sidebar-logo span{
+  font-size:20px;
+  font-weight:700;
+  color:var(--red);
+  letter-spacing:0.4px;
+}
+
+/* close button refinement */
+.cfg-close-btn{
+  font-size:36px;
+  color:var(--red);
+  cursor:pointer;
+  line-height:1;
+  transition:0.3s ease;
+}
+
+.cfg-close-btn:hover{
+  transform:rotate(180deg) scale(1.1);
+}
+
+/* MOBILE MENU ICON (Animated) */
+.cfg-menu-icon{
+  display:none;
+  width:28px;
+   padding: 6px 0;
+  cursor:pointer;
+  /* display:flex; */
+  flex-direction:column;
+  justify-content:space-between;
+}
+
+.cfg-menu-icon span{
+  display: block;
+  height:3px;
+  width:100%;
+  background:var(--red);
+  border-radius: 999px;
+    margin-bottom: 8px;   /* ✅ REAL spacing (mobile-safe) */
+    transition:
+        transform 0.45s cubic-bezier(.68,-0.55,.27,1.55),
+        opacity 0.3s ease;
+}
+
+.cfg-menu span:last-child{
+margin-bottom: 0;
+}
+
+/* ACTIVE → CLOSE ICON */
+.cfg-menu-icon.active span:nth-child(1){
+    transform: translateY(11px) rotate(135deg);
+}
+
+.cfg-menu-icon.active span:nth-child(2){
+   opacity: 0;
+    transform: scale(0);
+}
+
+.cfg-menu-icon.active span:nth-child(3){
+   transform: translateY(-11px) rotate(-135deg);
+}
+
+
+
+
+
+/* ----------------------------------------------
+   RESPONSIVE
+----------------------------------------------- */
+@media(max-width:900px){
+  .cfg-menu{display:none;}
+
+  .cfg-menu-icon{
+    display:flex;        
+    align-items:center;
+    justify-content:center;
+  }
+}
+
+</style>
+
+<script>
+const sidebar = document.getElementById("sidebar");
+const openMenu = document.getElementById("openMenu");
+const closeMenu = document.getElementById("closeMenu");
+
+/* OPEN / CLOSE via HAMBURGER */
+openMenu.addEventListener("click", (e) => {
+  e.stopPropagation();               // 🔴 stop bubbling
+  sidebar.classList.toggle("active");
+  openMenu.classList.toggle("active");
+});
+
+/* CLOSE via X */
+closeMenu.addEventListener("click", (e) => {
+  e.stopPropagation();
+  sidebar.classList.remove("active");
+  openMenu.classList.remove("active");
+});
+
+/* PREVENT CLOSE WHEN CLICKING INSIDE SIDEBAR */
+sidebar.addEventListener("click", (e) => {
+  e.stopPropagation();
+});
+
+/* CLOSE WHEN CLICKING ANYWHERE ELSE */
+document.addEventListener("click", () => {
+  if (sidebar.classList.contains("active")) {
+    sidebar.classList.remove("active");
+    openMenu.classList.remove("active");
+  }
+});
+</script>
+
+
+
+<script>
+const mobileProducts = document.getElementById("mobileProducts");
+const submenu = mobileProducts.nextElementSibling;
+
+mobileProducts.addEventListener("click", () => {
+  const parent = mobileProducts.parentElement;
+
+  parent.classList.toggle("active");
+
+  if (parent.classList.contains("active")) {
+    submenu.style.maxHeight = submenu.scrollHeight + "px";
+  } else {
+    submenu.style.maxHeight = null;
+  }
+});
+</script>
+
+
+
+
+<section id="about-overview" style="padding:40px 0; background:#f6f1ea; font-family:'Poppins',sans-serif;">
+  <div class="cfg-container-grid" style="max-width:1200px; margin:auto; padding:0 24px; display:grid; grid-template-columns:1.05fr 0.95fr; gap:70px; align-items:center;">
+      </div>
+</section>
+
+ 
+
+
+
+<section id="about-hero" style="
+  width:100%;
+  height:75vh;
+  min-height:420px;
+  font-family:'Poppins',sans-serif;
+  position:relative;
+  display:flex;
+  align-items:center;
+  overflow:hidden;
+  background:
+    linear-gradient(
+      rgba(0,0,0,0.45),
+      rgba(0,0,0,0.55)
+    ),
+    url('img/ele.jpg')
+    center center / cover no-repeat;
+">
+
+  <!-- VERY SUBTLE GRID (does NOT hide image) -->
+  <div style="
+    position:absolute;
+    inset:0;
+    background:
+      repeating-linear-gradient(
+        90deg,
+        rgba(255,255,255,0.025) 0,
+        rgba(255,255,255,0.025) 1px,
+        transparent 1px,
+        transparent 140px
+      );
+    pointer-events:none;
+  "></div>
+
+  <!-- CONTENT -->
+  <div style="
+    max-width:1200px;
+    margin:auto;
+    padding:0 24px;
+    position:relative;
+    z-index:2;
+  ">
+
+    <!-- TAG -->
+    <div style="
+      display:inline-block;
+      padding:6px 16px;
+      background:#c70000;
+      color:#ffffff;
+      font-size:12px;
+      letter-spacing:1px;
+      border-radius:999px;
+      margin-bottom:16px;
+    ">
+      ABOUT CFG COMPONENTS
+    </div>
+
+    <!-- HEADING (shifted left naturally) -->
+    <h1 style="
+      font-size:40px;
+      font-weight:800;
+      line-height:1.12;
+      margin:0;
+      color:#ffffff;
+      max-width:620px;
+    ">
+      Trusted Elevator<br>
+      <span style="color:#ffb3b3;">Components Partner</span>
+    </h1>
+
+    <!-- DESCRIPTION -->
+    <p style="
+      margin-top:14px;
+      max-width:520px;
+      font-size:16px;
+      line-height:1.6;
+      color:#eaeaea;
+    ">
+      Established in 2017, CFG Components has grown into a reliable and trusted
+      name in the elevator industry, supplying durable, high-performance
+      components backed by expertise and customer-centric values.
+    </p>
+
+  </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+<style>
+  /* Base Desktop Styles */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 70px;
+    align-items: center;
+    margin-bottom: 90px;
+  }
+
+  /* Tablet & Mobile Compatibility */
+  @media (max-width: 991px) {
+    #about-overview {
+      padding: 80px 0 60px !important; /* Reduce excessive padding */
+    }
+    
+    .about-grid {
+      grid-template-columns: 1fr; /* Stack into 1 column */
+      gap: 40px;
+      text-align: center; /* Optional: centers text for better mobile look */
+    }
+
+    .about-text p {
+      margin: 0 auto; /* Centers paragraph if text-align is center */
+    }
+
+    .about-text h2 {
+      font-size: 32px !important; /* Smaller heading for mobile */
+      line-height: 1.2 !important;
+    }
+    
+    .about-img img {
+      height: 300px !important; /* Reduce image height on mobile */
+    }
+  }
+</style>
+
+<section id="about-overview" style="padding:140px 0 120px; background:#f6f1ea; font-family:'Poppins',sans-serif; overflow:hidden; position:relative;">
+  <div style="max-width:1200px; margin:auto; padding:0 24px;">
+
+    <div class="about-grid">
+
+      <div class="about-img" style="border-radius:1px; overflow:hidden; box-shadow:0 40px 80px rgba(0,0,0,0.15);">
+        <img src="img/cf.jpg" alt="CFG Components Team" style="width:100%; height:420px; object-fit:cover; display:block;">
+      </div>
+
+      <div class="about-text">
+        <span style="font-size:14px; font-weight:600; letter-spacing:1px; color:#c70000; display:block; margin-bottom:12px;">
+          About Us
+        </span>
+
+        <h2 style="font-size:44px; font-weight:800; line-height:1.15; margin-bottom:22px; color:#1f1f1f;">
+          Building Trust in<br>
+          <span style="color:#c70000;">Elevator Components</span>
+        </h2>
+
+        <p style="font-size:17px; line-height:1.8; color:#444; max-width:520px;">
+          Established in 2017, <span style="color:#c70000; font-weight:600;">CFG Components</span> has grown into a reliable and trusted
+          name in the elevator industry. We specialize in trading and wholesale of
+          Elevator Machines, Doors, Hydraulics and essential Elevator Components.
+          <br><br>
+          With a strong focus on quality, durability and performance, we serve
+          residential, commercial and industrial sectors with confidence and care.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js"></script>
+
+<script>
+gsap.registerPlugin(ScrollTrigger);
+
+gsap.from(".about-img", {
+  scale:0.95,
+  opacity:0,
+  duration:1.2,
+  ease:"power3.out",
+  scrollTrigger:{
+    trigger:"#about-overview",
+    start:"top 70%"
+  }
+});
+
+gsap.from(".about-text", {
+  y:50,
+  opacity:0,
+  duration:1,
+  ease:"power3.out",
+  scrollTrigger:{
+    trigger:".about-text",
+    start:"top 75%"
+  }
+});
+</script>
+
+
+
+
+
+
+
+<div class="slider-container">
+
+  <!-- LEFT TEXT -->
+  <div class="left-slide">
+
+    <div>
+      <h1 style="color:#000000;">Our Values</h1>
+      <p>
+        Integrity, quality, and customer commitment form the foundation of
+        CFG Components. We believe in ethical business practices, long-term
+        partnerships, transparency and continuous improvement to deliver
+        dependable elevator solutions.
+      </p>
+    </div>
+    <!-- VISION -->
+    <div >
+      <h1 style="color:#000000;">Our Vision</h1>
+      <p>
+        To become a leading and trusted name in the elevator industry by
+        delivering innovative, reliable and high-performance components
+         that shape the future of vertical mobility. <!--To become the house for international brand elevator components by making them readily available for Indian manufacturers.--> We collaborate with global partners, maintain ready stock and ensure timely delivery to enhance manufacturing capability. 
+
+Our vision is to deliver the best with competitive pricing, customized solutions and long-term sustainability — being a valuable partner to every customer we serve.
+      </p>
+    </div>
+
+    <!-- MISSION -->
+    <div style="color:#222;">
+      <h1>Our Mission</h1>
+      <p>
+        To consistently supply quality Traction Machines, Elevator doors, Sensors
+        and Components while ensuring durability, competitive pricing
+        and timely delivery for every client. We are committed to satisfactory after-sales service, maintaining personal customer relationships and delivering prompt solutions through expert technical support.
+      </p>
+    </div>
+  </div>
+
+  <!-- RIGHT VISUAL -->
+  <div class="right-slide">
+    <!-- MISSION IMAGE -->
+    <div style="
+      background:
+        linear-gradient(180deg,rgba(0,0,0,0.1),rgba(0,0,0,0.1)),
+        url('img/missi.jpg') center/contain no-repeat;
+    "></div>
+
+    <!-- VISION IMAGE -->
+    <div style="
+      background:
+        linear-gradient(180deg,rgba(0,0,0,0.1),rgba(0,0,0,0.1)),
+        url('img/vision.jpg') center/contain no-repeat;
+    "></div>
+
+    <!-- VALUES IMAGE -->
+    <div style="
+      background:
+        linear-gradient(180deg,rgba(0,0,0,0.1),rgba(0,0,0,0.1)),
+        url('img/1.jpg') center/cover no-repeat;
+    "></div>
+
+
+  </div>
+
+  <!-- ARROWS -->
+  <div class="action-buttons">
+    <button class="down-button">
+      <i class="fa-solid fa-caret-down"></i>
+    </button>
+    <button class="up-button">
+      <i class="fa-solid fa-caret-up"></i>
+    </button>
+  </div>
+
+</div>
+
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .slider-container {
+    position: relative;
+    overflow: hidden;
+    width: 100vw; /* Use 100vw instead of 98.8 to avoid gaps */
+    height: 100vh;
+  }
+
+  /* LEFT PANEL (TEXT) */
+  .left-slide {
+    height: 100%;
+    width: 40%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: transform 0.6s ease-in-out;
+    z-index: 2;
+  }
+
+  .left-slide > div {
+    height: 100%;
+    padding: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: #f6f1ea;
+  }
+
+  .left-slide h1 {
+    font-size: 48px;
+    font-weight: 800;
+    margin-bottom: 25px;
+  }
+
+  .left-slide p {
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 420px;
+  }
+
+  /* RIGHT PANEL (IMAGES) */
+  .right-slide {
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 40%;
+    width: 60%;
+    transition: transform 0.6s ease-in-out;
+    background-color: #ffffff;
+  }
+
+  .right-slide > div {
+    height: 100%;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover; /* Changed to cover for better consistency */
+  }
+
+  /* BUTTONS */
+  .action-buttons button {
+    background-color: #c70000;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    font-size: 18px;
+    padding: 14px 18px;
+    transition: background-color 0.3s ease;
+    position: absolute;
+    left: 40%;
+    top: 50%;
+    z-index: 10;
+  }
+
+  .action-buttons .down-button {
+    transform: translateX(-100%);
+    border-radius: 50% 0 0 50%;
+  }
+
+  .action-buttons .up-button {
+    transform: translateY(-100%);
+    border-radius: 0 50% 50% 0;
+  }
+
+  /* ======================================================
+     MOBILE & TABLET COMPATIBILITY (Screens < 768px)
+     ====================================================== */
+ @media (max-width: 768px) {
+  .slider-container {
+    height: 100vh;
+  }
+
+  .left-slide,
+  .right-slide {
+    width: 100%;
+    height: 50vh;
+  }
+
+  .left-slide {
+    top: auto;
+    bottom: 0;
+  }
+
+  .right-slide {
+    top: 0;
+    left: 0;
+  }
+
+  /* Each slide becomes 50vh tall */
+  .left-slide > div,
+  .right-slide > div {
+    height: 50vh;
+  }
+
+  .left-slide > div {
+    padding: 30px 20px;
+    text-align: center;
+    align-items: center;
+  }
+
+  .left-slide h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+
+  .left-slide p {
+    font-size: 15px;
+    max-width: 100%;
+  }
+
+  .right-slide > div {
+    background-size: contain;
+  }
+
+  .action-buttons button {
+    left: 50%;
+    top: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+
+  
+</style>
+
+
+<script>
+const sliderContainer = document.querySelector(".slider-container");
+const slideRight = document.querySelector(".right-slide");
+const slideLeft = document.querySelector(".left-slide");
+const upButton = document.querySelector(".up-button");
+const downButton = document.querySelector(".down-button");
+
+const slidesLength = slideRight.querySelectorAll("div").length;
+let activeSlideIndex = 0;
+
+upButton.addEventListener("click", () => changeSlide("up"));
+downButton.addEventListener("click", () => changeSlide("down"));
+window.addEventListener("resize", setInitialPosition);
+
+function isMobile() {
+  return window.innerWidth <= 768;
+}
+
+function setInitialPosition() {
+  const slideSize = isMobile()
+    ? sliderContainer.clientHeight / 2   // 50vh
+    : sliderContainer.clientHeight;      // 100vh
+
+  slideLeft.style.top = `-${(slidesLength - 1) * slideSize}px`;
+  applyTransform(slideSize);
+}
+
+function changeSlide(direction) {
+  if (direction === "up") {
+    activeSlideIndex++;
+    if (activeSlideIndex > slidesLength - 1) activeSlideIndex = 0;
+  } else {
+    activeSlideIndex--;
+    if (activeSlideIndex < 0) activeSlideIndex = slidesLength - 1;
+  }
+
+  const slideSize = isMobile()
+    ? sliderContainer.clientHeight / 2
+    : sliderContainer.clientHeight;
+
+  applyTransform(slideSize);
+}
+
+function applyTransform(slideSize) {
+  slideRight.style.transform = `translateY(-${activeSlideIndex * slideSize}px)`;
+  slideLeft.style.transform = `translateY(${activeSlideIndex * slideSize}px)`;
+}
+
+setInitialPosition();
+</script>
+
+
+
+
+
+
+<section style="padding: 100px 0; background: #ffffff; font-family: 'Poppins', sans-serif; color: #000000;">
+
+    <div class="cfg-header-container" style="max-width: 1200px; margin: auto; padding: 0 20px 40px; display: flex; justify-content: space-between; align-items: flex-end;">
+        <h2 style="font-size: 38px; font-weight: 800; margin: 0;">
+            Why Choose <span style="color: #c70000;">CFG Components ?</span>
+        </h2>
+
+        <div class="cfg-nav-btns">
+            <button id="cfgPrev" style="width: 42px; height: 42px; border-radius: 50%; border: none; background: #c70000; color: #fff; font-size: 22px; cursor: pointer; margin-right: 6px;">‹</button>
+            <button id="cfgNext" style="width: 42px; height: 42px; border-radius: 50%; border: none; background: #c70000; color: #fff; font-size: 22px; cursor: pointer;">›</button>
+        </div>
+    </div>
+
+    <div class="cfg-slider-wrapper" style="max-width: 1200px; margin: auto; overflow: hidden; padding: 0 100px;">
+        <div id="cfgTrack" style="display: flex; gap: 16px; align-items: stretch;">
+
+            <div class="cfg-card active">
+                <img src="img/111.jpg" alt="Experience">
+                <div class="cfg-content">
+                    <h3>Since 2017</h3>
+                    <p>9+ years of trusted experience in elevator components trading.</p>
+                </div>
+            </div>
+
+            <div class="cfg-card">
+                <img src="img/comm.jpg" alt="Range">
+                <div class="cfg-content">
+                    <h3>Wide Product Range</h3>
+                    <p>Machines, Doors, Hydraulics & Accessories under one roof.</p>
+                </div>
+            </div>
+
+            <div class="cfg-card">
+                <img src="img/quality.jpg" alt="Reliability">
+                <div class="cfg-content">
+                    <h3>Quality & Reliability</h3>
+                    <p>Products selected for durability, safety & performance.</p>
+                </div>
+            </div>
+
+            <div class="cfg-card">
+                <img src="img/price.jpg" alt="Pricing">
+                <div class="cfg-content">
+                    <h3>Competitive Pricing</h3>
+                    <p>Best market pricing with dependable logistics.</p>
+                </div>
+            </div>
+
+            <div class="cfg-card">
+                <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1200" alt="Delivery">
+                <div class="cfg-content">
+                    <h3>Timely Delivery</h3>
+                    <p>On-time supply ensuring smooth project execution.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <style>
+        .cfg-card {
+            width: 120px;
+            height: 500px;
+            border-radius: 8px;
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+            background: #111;
+            transition: width .6s cubic-bezier(.25, .46, .45, .94), box-shadow .6s ease;
+            flex-shrink: 0;
+        }
+
+        .cfg-card.active {
+            width: 500px;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
+        }
+
+        .cfg-card img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .cfg-card.active img {
+            transform: scale(1.05);
+        }
+
+        .cfg-content {
+            position: absolute;
+            inset: 0;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, transparent 60%);
+            opacity: 0;
+            transition: opacity .4s ease;
+        }
+
+        .cfg-card.active .cfg-content {
+            opacity: 1;
+        }
+
+        .cfg-content h3 {
+            font-size: 28px;
+            font-weight: 800;
+            margin-bottom: 8px;
+            color: #ffffff;
+        }
+
+        .cfg-content p {
+            font-size: 15px;
+            line-height: 1.5;
+            color: #eeeeee;
+            max-width: 320px;
+            margin: 0;
+        }
+
+        /* MOBILE & TABLET COMPATIBILITY */
+        @media (max-width: 991px) {
+            .cfg-header-container {
+                flex-direction: column;
+                align-items: center !important;
+                text-align: center;
+                gap: 20px;
+            }
+
+            .cfg-slider-wrapper {
+                padding: 0 20px !important;
+            }
+
+            #cfgTrack {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .cfg-card {
+                width: 100% !important;
+                height: 280px !important;
+                cursor: default;
+            }
+
+            .cfg-content {
+                opacity: 1 !important;
+                background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, transparent 100%) !important;
+            }
+
+            .cfg-nav-btns {
+                display: none; /* Navigation buttons not needed in stacked layout */
+            }
+
+            .cfg-content h3 {
+                font-size: 22px;
+            }
+        }
+    </style>
+
+    <script>
+        const cards = document.querySelectorAll('.cfg-card');
+        const prev = document.getElementById('cfgPrev');
+        const next = document.getElementById('cfgNext');
+        let current = 0;
+
+        function activate(index) {
+            cards.forEach((c, i) => c.classList.toggle('active', i === index));
+            current = index;
+
+            // Optional: Scroll to card on mobile when clicked
+            if (window.innerWidth < 992) {
+                cards[index].scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+        }
+
+        cards.forEach((card, i) => {
+            card.addEventListener('mouseenter', () => {
+                if (window.innerWidth >= 992) activate(i);
+            });
+            card.addEventListener('click', () => activate(i));
+        });
+
+        prev.onclick = () => activate((current - 1 + cards.length) % cards.length);
+        next.onclick = () => activate((current + 1) % cards.length);
+    </script>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section id="cfg-slider" style="
+  position:relative;
+  width:100%;
+  height:80vh;
+  overflow:hidden;
+  background:#f6f1ea;
+  font-family:Poppins,sans-serif;
+">
+
+  <style>
+    /* Default Slide styling */
+    .cfg-slide {
+      flex: 0 0 100%;
+      display: flex;
+    }
+
+    .slide-content {
+      width: 45%;
+      padding: 80px;
+      color: #000000;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .slide-image {
+      width: 50%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .slider-track {
+    display: flex;
+    height: 100%;
+    /* This makes the movement buttery smooth */
+    transition: transform 0.8s cubic-bezier(0.65, 0, 0.35, 1);
+    will-change: transform;
+}
+
+    /* Tablet & Mobile Adjustments */
+    @media (max-width: 1024px) {
+      #cfg-slider { height: auto; min-height: 80vh; }
+      .cfg-slide { flex-direction: column; }
+      .slide-image { width: 100%; height: 350px; }
+      .slide-content { width: 100%; padding: 40px 24px; text-align: center; }
+      .slide-content h2 { font-size: 24px; }
+      .slide-content p { font-size: 14px; }
+      
+      /* Reposition controls for mobile */
+      .slider-controls {
+        position: relative !important;
+        bottom: 20px !important;
+        right: 0 !important;
+        justify-content: center !important;
+        margin-top: 20px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .slide-image { height: 250px; }
+      .slide-content { padding: 30px 20px 60px 20px; }
+    }
+  </style>
+
+  <div id="cfg-track" style="
+    display:flex;
+    height:100%;
+    will-change:transform;
+  ">
+
+    <div class="cfg-slide">
+      <img src="img/glassele.jpg" class="slide-image">
+      <div class="slide-content">
+        <h2>Precision Elevator Components</h2>
+        <p>High-performance machines engineered for reliability. Elevator suitable for all types of constructions for catering to the need of vertical transport of Passenger and Goods, customised from concept to delivery in different types lifting options like Traction, MRL and Hydraulic Elevator System.</p>
+      </div>
+    </div>
+
+    <div class="cfg-slide">
+      <img src="img/gearless-traction-machine-removebg-preview.png" class="slide-image">
+      <div class="slide-content">
+        <h2>Gearless Traction Machine</h2>
+        <p>A gearless traction machine is an elevator drive system where the motor shaft is directly connected to the traction sheave (no gearbox). This allows smooth, quiet and energy-efficient elevator operation. A proven partner to elevator manufacturers across India.</p>
+      </div>
+    </div>
+
+    <div class="cfg-slide">
+      <img src="img/ench-.png" class="slide-image">
+      <div class="slide-content">
+        <h2>Machine Encoders</h2>
+        <p>A machine encoder is a precision feedback device mounted on the elevator motor (or traction sheave) that continuously reports. This data is sent to the elevator controller / VVVF drive, allowing smooth, safe and accurate elevator travel. Traction Machines, Elevator Doors, Hydraulics & complete lift solutions.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="slider-controls" style="
+    position:absolute;
+    bottom:80px;
+    right:60px;
+    display:flex;
+    align-items:center;
+    gap:20px;
+    color:#da1a1a;
+    z-index:10;
+  ">
+    <button id="prev" style="padding:12px 18px; cursor:pointer;">←</button>
+    <span id="counter">1 / 3</span>
+    <button id="next" style="padding:12px 18px; cursor:pointer;">→</button>
+  </div>
+
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+
+<script>
+window.addEventListener("load", () => {
+  const track = document.getElementById("cfg-track");
+  const slides = document.querySelectorAll(".cfg-slide");
+  const counter = document.getElementById("counter");
+
+  let index = 0;
+  const total = slides.length;
+
+  function update() {
+    let slideWidth = slides[0].offsetWidth;
+
+    // GSAP handles the timing and "feel" of the slide
+    gsap.to(track, {
+        x: -index * slideWidth,
+        duration: 1.5, // Increase for a more luxurious feel
+        ease: "power4.inOut", // The "Gold Standard" for smooth UI motion
+        overwrite: "auto" // Prevents animation glitches if user clicks too fast
+    });
+
+    counter.innerText = `${index + 1} / ${total}`;
+}
+
+  document.getElementById("next").onclick = () => {
+    index = (index + 1) % total;
+    update();
+  };
+
+  document.getElementById("prev").onclick = () => {
+    index = (index - 1 + total) % total;
+    update();
+  };
+
+  /* AUTOPLAY */
+  let auto = setInterval(() => {
+    index = (index + 1) % total;
+    update();
+  }, 4000);
+
+  /* PAUSE ON HOVER */
+  document.getElementById("cfg-slider").addEventListener("mouseenter", () => {
+    clearInterval(auto);
+  });
+
+  document.getElementById("cfg-slider").addEventListener("mouseleave", () => {
+    auto = setInterval(() => {
+      index = (index + 1) % total;
+      update();
+    }, 4000);
+  });
+
+  /* RESIZE FIX */
+  window.addEventListener("resize", update);
+});
+</script>
+
+
+
+
+<!-- CFG PREMIUM MARQUEE -->
+<!-- CFG GSAP MARQUEE WITH GEAR -->
+<section style="
+  width:100%;
+  background:#111;
+  overflow:hidden;
+  font-family:'Poppins',sans-serif;
+">
+
+  <div style="width:100%; overflow:hidden;">
+
+    <div id="cfgMarqueeTrack" style="
+      display:flex;
+      width:max-content;
+      align-items:center;
+      padding:18px 0;
+      white-space:nowrap;
+    ">
+
+      <!-- CONTENT (DUPLICATED FOR LOOP) -->
+      <div class="cfg-marquee-content">
+        <span class="cfg-brand">CFG COMPONENTS</span>
+        <span class="cfg-text">Precision Elevator Components</span>
+
+        <span class="cfg-gear">⚙</span>
+
+        <span class="cfg-text">Trusted Since 2017</span>
+
+        <span class="cfg-gear">⚙</span>
+
+        <span class="cfg-text">Doors • Traction Machines • Hydraulics</span>
+
+        <span class="cfg-gear">⚙</span>
+
+        <span class="cfg-text">Quality • Reliability • Performance</span>
+      </div>
+
+      <div class="cfg-marquee-content">
+        <span class="cfg-brand">CFG COMPONENTS</span>
+        <span class="cfg-text">Precision Elevator Components</span>
+
+        <span class="cfg-gear">⚙</span>
+
+        <span class="cfg-text">Trusted Since 2017</span>
+
+        <span class="cfg-gear">⚙</span>
+
+        <span class="cfg-text">Doors • Traction Machines • Hydraulics</span>
+
+        <span class="cfg-gear">⚙</span>
+
+        <span class="cfg-text">Quality • Reliability • Performance</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+
+<style>
+.cfg-marquee-content{
+  display:flex;
+  align-items:center;
+}
+
+/* TEXT */
+.cfg-brand{
+  color:#c70000;
+  font-weight:800;
+  font-size:24px;
+  margin:0 40px;
+}
+
+.cfg-text{
+  color:#fff;
+  font-size:20px;
+  margin-right:40px;
+}
+
+/* GEAR */
+.cfg-gear{
+  color:#c70000;
+  font-size:26px;
+  margin-right:40px;
+  display:inline-flex;
+}
+
+/* MOBILE SCALE */
+@media (max-width:768px){
+  .cfg-brand{ font-size:18px; margin:0 24px; }
+  .cfg-text{ font-size:15px; margin-right:24px; }
+  .cfg-gear{ font-size:20px; margin-right:24px; }
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+  const track = document.getElementById("cfgMarqueeTrack");
+
+  // MARQUEE MOVE
+  const marqueeTween = gsap.to(track, {
+    xPercent: -50,
+    duration: 22,
+    ease: "none",
+    repeat: -1
+  });
+
+  // ROTATING GEARS
+  gsap.to(".cfg-gear", {
+    rotation: 360,
+    duration: 3,
+    ease: "linear",
+    repeat: -1,
+    transformOrigin: "50% 50%"
+  });
+
+  // PAUSE ON HOVER
+  track.addEventListener("mouseenter", () => marqueeTween.pause());
+  track.addEventListener("mouseleave", () => marqueeTween.resume());
+
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ============================================================
+                 CLEAN FOOTER (ONLY ORANGE WAVE)
+=============================================================== -->
+<div id="footer-placeholder"></div>
+
+<script>
+fetch("footer.html")
+  .then(res => res.text())
+  .then(data => {
+    document.getElementById("footer-placeholder").innerHTML = data;
+  });
+</script>
+
+
+
+  
+</body>
+</html>
